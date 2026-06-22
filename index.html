@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KodNest One Page Blog</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f4f4;
+    font-family:Georgia, serif;
+    padding:20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+.header{
+    border-bottom:2px solid #ccc;
+    padding-bottom:10px;
+}
+
+.header h1{
+    font-size:42px;
+}
+
+.header span{
+    color:#45c7c7;
+}
+
+.header p{
+    color:#666;
+    margin-top:8px;
+}
+
+.topbar{
+    background:#45c7c7;
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+    color:white;
+    margin:20px 0;
+    font-size:24px;
+}
+
+.main{
+    display:flex;
+    gap:25px;
+}
+
+.left{
+    width:30%;
+}
+
+.right{
+    width:70%;
+}
+
+h2{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.left p,
+.right p{
+    color:#666;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.contact{
+    margin-top:15px;
+}
+
+.contact p{
+    margin-bottom:10px;
+}
+
+.circle{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:25px auto;
+}
+
+.banner{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border:1px solid #ddd;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-top:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-top:20px;
+}
+
+.card{
+    background:#45c7c7;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.card h3{
+    margin-bottom:5px;
+}
+
+.course-section{
+    display:flex;
+    gap:30px;
+    margin-top:15px;
+}
+
+.course-section ul{
+    padding-left:20px;
+}
+
+.course-section li{
+    margin-bottom:10px;
+}
+
+.trainers{
+    display:flex;
+    gap:20px;
+    margin-top:15px;
+}
+
+.trainer{
+    text-align:center;
+}
+
+.trainer img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.testimonials{
+    display:flex;
+    gap:15px;
+    margin-top:15px;
+}
+
+.review{
+    background:#f7f7f7;
+    padding:15px;
+    border-left:5px solid #45c7c7;
+}
+
+.partners{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-top:15px;
+}
+
+.partner{
+    border:1px solid #ddd;
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table th,
+table td{
+    border:1px solid #45c7c7;
+    padding:12px;
+    text-align:center;
+}
+
+.footer{
+    background:#45c7c7;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:25px;
+}
+
+@media(max-width:768px){
+
+.main{
+    flex-direction:column;
+}
+
+.left,
+.right{
+    width:100%;
+}
+
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.gallery{
+    grid-template-columns:1fr;
+}
+
+.partners{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.testimonials{
+    flex-direction:column;
+}
+
+.course-section{
+    flex-direction:column;
+}
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1><span>KodNest Blog Template</span></h1>
+<p>
+A one-page blog showcasing KodNest training programs,
+placements, student success stories and career opportunities.
+</p>
+</div>
+
+<div class="topbar">
+<div>KodNest Blog</div>
+<div>KodNest Training Institute</div>
+</div>
+
+<div class="main">
+
+<div class="left">
+
+<h2>About KodNest</h2>
+
+<p>
+KodNest is a leading software training institute helping students
+become industry-ready developers through practical learning,
+live projects and placement assistance.
+</p>
+
+<h2>Let's Learn Together</h2>
+
+<p>
+We provide Java Full Stack, MERN Stack, Python Full Stack,
+SQL, Aptitude and Interview Preparation training.
+</p>
+
+<div class="contact">
+<p>📍 Bangalore</p>
+<p>📧 info@kodnest.com</p>
+<p>🌐 www.kodnest.com</p>
+</div>
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500" class="circle">
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500" class="circle">
+
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=500" class="circle">
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500" class="circle">
+
+<img src="https://images.unsplash.com/photo-1522202222206-b750f0173c4f?w=500" class="circle">
+
+</div>
+
+<div class="right">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200" class="banner">
+
+<br><br>
+
+<h2>About The Institute</h2>
+
+<p>
+KodNest specializes in Full Stack Development, Java Programming,
+MERN Stack, Python Development, SQL, Aptitude Training,
+Communication Skills and Placement Preparation.
+</p>
+
+<h2>Training Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600">
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600">
+
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600">
+
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600">
+
+</div>
+
+<h2 style="margin-top:20px;">Placement Highlights</h2>
+
+<div class="stats">
+
+<div class="card">
+<h3>5000+</h3>
+<p>Students</p>
+</div>
+
+<div class="card">
+<h3>1000+</h3>
+<p>Placements</p>
+</div>
+
+<div class="card">
+<h3>50+</h3>
+<p>Hiring Partners</p>
+</div>
+
+<div class="card">
+<h3>4.8★</h3>
+<p>Rating</p>
+</div>
+
+</div>
+
+<h2 style="margin-top:20px;">Courses Offered</h2>
+
+<div class="course-section">
+
+<ul>
+<li>Java Full Stack Development</li>
+<li>MERN Stack Development</li>
+<li>Python Full Stack Development</li>
+<li>SQL & Database Training</li>
+</ul>
+
+<ul>
+<li>Mock Interviews</li>
+<li>Resume Building</li>
+<li>Soft Skills Training</li>
+<li>Placement Assistance</li>
+</ul>
+
+</div>
+
+<h2 style="margin-top:20px;">Expert Trainers</h2>
+
+<div class="trainers">
+
+<div class="trainer">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300">
+<p>Java Trainer</p>
+</div>
+
+<div class="trainer">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300">
+<p>MERN Trainer</p>
+</div>
+
+</div>
+
+<h2 style="margin-top:20px;">Student Testimonials</h2>
+
+<div class="testimonials">
+
+<div class="review">
+<strong>Riya B R</strong>
+<p>
+KodNest improved my coding, communication and interview skills.
+</p>
+</div>
+
+<div class="review">
+<strong>Rahul Kumar</strong>
+<p>
+The full stack training and placement support helped me
+build confidence for job opportunities.
+</p>
+</div>
+
+</div>
+
+<h2 style="margin-top:20px;">Hiring Partners</h2>
+
+<div class="partners">
+
+<div class="partner">Google</div>
+<div class="partner">Amazon</div>
+<div class="partner">Microsoft</div>
+<div class="partner">IBM</div>
+
+</div>
+
+<h2 style="margin-top:20px;">Placement Statistics</h2>
+
+<table>
+
+<tr>
+<th>Students Trained</th>
+<td>5000+</td>
+</tr>
+
+<tr>
+<th>Placements</th>
+<td>1000+</td>
+</tr>
+
+<tr>
+<th>Placement Support</th>
+<td>100%</td>
+</tr>
+
+<tr>
+<th>Hiring Partners</th>
+<td>50+</td>
+</tr>
+
+<tr>
+<th>Student Rating</th>
+<td>4.8★</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 KodNest Training Institute | Learn • Build • Grow
+</div>
+
+</div>
+
+</body>
+</html>
